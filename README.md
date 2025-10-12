@@ -1,4 +1,4 @@
-Verdant Wellness - Онлайн-магазин трав
+Verdant Wellness - 
 ========================================
 
 Ссылка на репозиторий: https://github.com/azizsamiev1221-max/Herbals-shop-i.git
